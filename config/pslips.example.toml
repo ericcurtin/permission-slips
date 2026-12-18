@@ -1,0 +1,53 @@
+# Example configuration. Copy to pslips.toml and change the paths.
+# All paths must be absolute.
+
+[paths]
+state_dir = "/path/to/state"          # logs, pid files, errand records, gateway state
+mail_root = "/path/to/state/mail"     # a mail folder can only be chosen under this root
+out_root = "/path/to/state/out"       # an output folder can only be chosen under this root
+repo_dir = "/path/to/permission-slips"
+
+[gateway]
+name = "pslips"
+# Must be an address the docker bridge can reach. 172.17.0.1 is docker0 only, not your LAN.
+bind = "172.17.0.1:17690"
+openshell = "/usr/bin/openshell"
+openshell_gateway = "/usr/bin/openshell-gateway"
+
+[llmman]
+binary = "/usr/bin/llmman"
+bind = "172.17.0.1:17436"
+sandbox_host = "host.openshell.internal"
+port = 17436
+model = "docker.io/ai/qwen3.8:27b"
+runtime = "bin"
+
+[worker]
+image = "pslips-worker:dev"
+timeout_secs = 900
+model = "docker.io/ai/gemma4:12b"   # the worker model; the chat and dispatcher agents use the [llmman] model
+
+[mocks]
+bind = "172.17.0.1"
+shop_port = 8101
+carrier_port = 8102
+collector_port = 8199
+
+[openclaw]
+prefix = "/path/to/npm-prefix"        # contains node_modules/openclaw (2026.12.13)
+state_dir = "/path/to/state/openclaw" # the project instance's own state and config
+home_dir = "/path/to/state/oc-home"
+port = 18790
+node = "/usr/bin/node"
+
+# Hosts the dispatcher may pick from without the user typing them.
+# Demo values: the mock services share one host alias that OpenShell can resolve (see docs/DECISIONS.md).
+[[retailers]]
+name = "Fjord & Pine"
+host = "host.openshell.internal"
+port = 8101
+
+[[carriers]]
+name = "NorthStar Parcel"
+host = "host.openshell.internal"
+port = 8102

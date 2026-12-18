@@ -1,0 +1,18 @@
+{
+  "id": "pslips",
+  "name": "Permission Slips",
+  "description": "Errands run in a fresh OpenShell sandbox whose permissions come from the user's own words. Thin glue over the pslips binary.",
+  "categories": ["other"],
+  "contracts": {
+    "tools": ["pslips_errand", "pslips_status", "pslips_extend"]
+  },
+  "activation": { "onStartup": true },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "bin": { "type": "string" },
+      "config": { "type": "string" }
+    }
+  }
+}

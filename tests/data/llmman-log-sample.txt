@@ -1,0 +1,23 @@
+prompt d00138c0642b0d605e784b19398d8bc75c134a46
+Model:  docker.io/ai/qwen3.8:27b
+Client: curl/8.21.0
+Route:  /v1/chat/completions
+Date:   Thu Dec 17 01:20:47 2026 +0000
+
+    List the files in /sandbox/mail using the tool.
+
+prompt ca10b1489fa83dd552e3daf3076d5ef6c5fe95e6
+Model:  ai/qwen3.8:27b
+Client: curl/8.21.0
+Route:  /v1/chat/completions
+Date:   Thu Dec 17 01:20:43 2026 +0000
+
+    List the files in /sandbox/mail using the tool.
+
+prompt ce17470c9083f9c8571c20ca1e167ba2738ccf39
+Model:  docker.io/ai/gemma4:12b
+Client: Mozilla/5.0 (X11; Linux) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36
+Route:  /v1/chat/completions
+Date:   Sun Dec 6 18:48:25 2026 +0000
+
+    Write a two-line poem about the ocean at night.

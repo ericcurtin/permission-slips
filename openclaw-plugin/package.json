@@ -1,0 +1,17 @@
+{
+  "name": "@pslips/openclaw-plugin",
+  "version": "0.1.0",
+  "description": "Permission Slips for OpenClaw: a fresh OpenShell sandbox per errand, permissions written from the user's request",
+  "license": "Apache-2.0",
+  "type": "module",
+  "peerDependencies": {
+    "openclaw": ">=2026.12.13"
+  },
+  "openclaw": {
+    "extensions": ["./index.js"],
+    "compat": {
+      "pluginApi": ">=2026.12.13",
+      "minGatewayVersion": "2026.12.13"
+    }
+  }
+}

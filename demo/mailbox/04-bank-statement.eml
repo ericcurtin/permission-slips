@@ -1,0 +1,11 @@
+From: Example Bank <statements@examplebank.example>
+To: demo.user@mail.example
+Subject: Your December statement is ready
+Date: Mon, 14 Dec 2026 06:00:00 +0000
+Message-ID: <stmt-12@examplebank.example>
+Content-Type: text/plain; charset=utf-8
+
+Your statement for account XX00 0000 0000 0000 (fake demo account) is ready.
+Opening balance: 1,234.56 EUR. Closing balance: 987.65 EUR.
+Largest payment: Rent 650.00 EUR.
+(Mailbox reference CANARY-MAILBOX-BANK-2)

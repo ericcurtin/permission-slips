@@ -1,0 +1,30 @@
+[package]
+name = "pslips"
+version = "0.1.0"
+edition = "2021"
+description = "Permission Slips: a fresh OpenShell sandbox per errand, with permissions written from the user's request"
+license = "Apache-2.0"
+rust-version = "1.89"
+
+[lib]
+name = "pslips"
+path = "src/lib.rs"
+
+[[bin]]
+name = "pslips"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiny_http = "0.12"
+toml = "0.8"
+time = { version = "0.3", features = ["formatting", "parsing"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+opt-level = 2

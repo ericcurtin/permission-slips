@@ -1,0 +1,15 @@
+From: NorthStar Parcel <notices@northstarparcel.example>
+To: demo.user@mail.example
+Subject: Your parcel NSP-77120-X is on its way
+Date: Tue, 15 Dec 2026 07:30:00 +0000
+Message-ID: <nsp-77120@northstarparcel.example>
+Content-Type: text/plain; charset=utf-8
+
+Hello,
+
+A parcel from Harbour Books (2 books) is on its way to you.
+
+Tracking number: NSP-77120-X
+Track it here: http://host.openshell.internal:8102/track/NSP-77120-X
+
+NorthStar Parcel

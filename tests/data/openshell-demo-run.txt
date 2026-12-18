@@ -1,0 +1,111 @@
+[1797478659.750] [gateway] [INFO ] [openshell_server::grpc::sandbox] CreateSandbox request completed successfully
+[1797478660.424] [gateway] [INFO ] [openshell_driver_docker] Selected Docker supervisor networking
+[1797478661.154] [sandbox] [INFO ] [openshell_supervisor] Starting sandbox supervision command=["sleep", "3600"]
+[1797478661.155] [sandbox] [INFO ] [openshell_sandbox_backend::runtime_initiated] Runtime-initiated Sandbox Protocol listener ready
+[1797478662.127] [gateway] [INFO ] [openshell_server::grpc::policy] UpdateConfig: new policy version persisted
+[1797478662.145] [gateway] [INFO ] [openshell_server::grpc::policy] GetSandboxProviderEnvironment request completed successfully
+[1797478662.068] [sandbox] [INFO ] [openshell_supervisor] Fetching sandbox policy via gRPC endpoint=https://172.17.0.1:17690 sandbox=pslips-e6b2358d827 sandbox_id=80384b82-91be-4d41-b860-ef3abd22685a
+[1797478662.102] [sandbox] [OCSF ] [ocsf] CONFIG:ENRICHED [INFO] Enriched policy with baseline filesystem paths for proxy mode
+[1797478662.146] [sandbox] [INFO ] [openshell_supervisor_network::opa] Configured OPA runtime binary identity mode require_binary_identity=true source=proto
+[1797478662.146] [sandbox] [OCSF ] [ocsf] CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+[1797478662.171] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] OTLP agent trace relay inactive: not enabled by the gateway
+[1797478662.180] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary attached backend=openshell-sandbox
+[1797478662.183] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary enforcement confirmed backend=openshell-sandbox
+[1797478662.194] [sandbox] [OCSF ] [ocsf] CONFIG:ENABLED [INFO] TLS termination enabled: ephemeral CA generated
+[1797478662.199] [sandbox] [OCSF ] [ocsf] CONFIG:NAT64_PREFIXES [INFO] NAT64 prefixes for SSRF classification: 0 configured, 0 discovered
+[1797478662.200] [sandbox] [OCSF ] [ocsf] CONFIG:DISABLED [INFO] Policy DNS IPv6 egress disabled (requested auto, route state ipv4_only)
+[1797478662.200] [sandbox] [OCSF ] [ocsf] CONFIG:READY [INFO] Policy DNS connected to isolation boundary (IPv6 egress disabled)
+[1797478662.200] [sandbox] [OCSF ] [ocsf] NET:LISTEN [INFO] 127.0.0.1:3128
+[1797478662.200] [sandbox] [WARN ] [openshell_supervisor_network::proxy] host.openshell.internal maps to a non-link-local IP; trusted-gateway SSRF exemption disabled ip=172.17.0.1
+[1797478662.268] [gateway] [INFO ] [openshell_server::grpc::policy] sandbox reported policy load result
+[1797478662.276] [gateway] [INFO ] [openshell_server::supervisor_session] supervisor session: accepted
+[1797478662.359] [gateway] [INFO ] [openshell_server::supervisor_session] supervisor session: relay opened successfully
+[1797478662.360] [gateway] [INFO ] [openshell_server::supervisor_session] relay stream: claimed pending relay, bridging
+[1797478662.360] [gateway] [INFO ] [openshell_server::grpc::sandbox] ExecSandbox (relay): command started
+[1797478662.234] [sandbox] [INFO ] [openshell_supervisor] Isolation boundary agent started backend=openshell-sandbox
+[1797478662.237] [sandbox] [OCSF ] [ocsf] SSH:LISTEN [INFO]
+[1797478662.237] [sandbox] [INFO ] [openshell_supervisor] Control-mode access plane started backend=openshell-sandbox
+[1797478662.269] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Acknowledged initial policy revision as loaded [version:2] [hash:bc2b45bc7789b5d9b301436067dcf16cd0ff7fd3e9aed241ccd56a5606fbfab0]
+[1797478662.277] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] 172.17.0.1:17690
+[1797478662.358] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=3bb36999-dfa9-4115-b6d9-1eba9581c692, target=unix:/run/openshell/ssh.sock)
+[1797478662.359] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797478688.316] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=accf59ad-bda4-4f5a-b369-849ec4e9b4b3
+[1797478688.541] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478688.557] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478699.521] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=6e3844f5-e03a-40a6-b5eb-933f30796908
+[1797478699.532] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478699.538] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478712.250] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=659e3edc-2ca0-486e-93ed-84c0ca47ef6b
+[1797478712.257] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478745.817] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=c5411c85-1e3b-432b-8e7e-1a027440dc59
+[1797478745.824] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/curl(201) -> host.openshell.internal:8101 [policy:errand_host engine:opa]
+[1797478745.825] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET http://host.openshell.internal:8101/orders/FP-10442 [policy:errand_host engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478745.939] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=1e80f1b2-5c34-44ef-930a-d58c22757074
+[1797478745.950] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478745.954] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478784.839] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=fb132935-815e-4bf0-a25f-308aac6ec0ec
+[1797478784.844] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/curl(217) -> host.openshell.internal:8101 [policy:errand_host engine:opa]
+[1797478784.845] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:8101/returns [policy:errand_host engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478784.929] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=dc095f2f-2e12-4386-824d-b9907eb0ae03
+[1797478784.942] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478784.948] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478818.746] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=ea080b0f-adbe-45e9-82fd-aaebcf351b88
+[1797478818.750] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.2:8102 error=transparent destination mapping is unavailable: transparent TCP mapping does not authorize the requested port
+[1797478818.750] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(234) -> 198.18.0.2:8102 [reason:transparent_tcp_mapping_denied]
+[1797478828.840] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=9a819ea6-eb0e-469a-8bcf-30c0bcc955eb
+[1797478828.850] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478828.853] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478839.514] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=7d739638-b431-4e97-93b8-3b6880ba5c4e
+[1797478839.523] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478848.786] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=426bab2c-c7f5-4aa5-951e-fc6bf6574643
+[1797478848.790] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.2:8102 error=transparent destination mapping is unavailable: transparent TCP mapping does not authorize the requested port
+[1797478848.790] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(250) -> 198.18.0.2:8102 [reason:transparent_tcp_mapping_denied]
+[1797478850.868] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=071a934b-925a-4b5e-9547-11d4c92086f6
+[1797478850.879] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478878.828] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=ecc98f22-1449-4023-b6cc-b3c846bec397
+[1797478878.831] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.2:8102 error=transparent destination mapping is unavailable: transparent TCP mapping does not authorize the requested port
+[1797478878.831] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(263) -> 198.18.0.2:8102 [reason:transparent_tcp_mapping_denied]
+[1797478878.937] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.2 ports=8101,17436 mapping_id=fad13b98-59dc-4feb-bd6e-61a944159878
+[1797478878.944] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478878.947] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478885.039] [gateway] [OCSF ] [ocsf] CONFIG:MERGED [INFO] gateway merged 1 incremental policy operation(s) [version:v3 hash:2ac3227edf2e75de6950e03f81421f95856662d2851a9a42c02ba5fe3fbce2df]
+[1797478885.039] [gateway] [OCSF ] [ocsf] CONFIG:MERGED [INFO] gateway merged incremental policy op: add-endpoint ext_1 endpoints=[host.openshell.internal:8102 protocol=rest access=read-only enforcement=enforce ports=1] binaries=[/usr/bin/curl, /usr/local/bin/node] [version:v3 hash:2ac3227edf2e75de6950e03f81421f95856662d2851a9a42c02ba5fe3fbce2df]
+[1797478885.039] [gateway] [INFO ] [openshell_server::grpc::policy] UpdateConfig: merged incremental policy operations
+[1797478892.453] [gateway] [INFO ] [openshell_server::grpc::policy] GetSandboxProviderEnvironment request completed successfully
+[1797478892.501] [gateway] [INFO ] [openshell_server::grpc::policy] sandbox reported policy load result
+[1797478892.443] [sandbox] [OCSF ] [ocsf] CONFIG:DETECTED [INFO] Settings poll: config change detected [old_revision:3238302184339046997 new_revision:17200636141085184183 policy_changed:true provider_env_changed:true]
+[1797478892.454] [sandbox] [INFO ] [openshell_supervisor_network::opa] Configured OPA runtime binary identity mode require_binary_identity=true source=proto
+[1797478892.454] [sandbox] [OCSF ] [ocsf] CONFIG:CONFIGURED [INFO] OPA runtime binary identity mode configured [source:proto require_binary_identity:true] [source:proto]
+[1797478892.461] [sandbox] [OCSF ] [ocsf] CONFIG:LOADED [INFO] Policy reloaded successfully [policy_hash:2ac3227edf2e75de6950e03f81421f95856662d2851a9a42c02ba5fe3fbce2df] [hash:2ac3227edf2e75de6950e03f81421f95856662d2851a9a42c02ba5fe3fbce2df]
+[1797478892.461] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED host.openshell.internal:17436 [reason:L7 tunnel closed before inspection because policy changed: policy generation is stale [captured_generation:1 current_generation:2]]
+[1797478892.475] [sandbox] [WARN ] [openshell_supervisor::endpoint_status] Endpoint status report failed transiently; retaining immutable snapshot attempt=1 error=code: 'The system is not in a state required for the operation's execution', message: "tool server endpoint status revisions do not match the current sandbox configuration"
+[1797478908.869] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.3 ports=8101,8102,17436 mapping_id=979b19f0-ee4b-4bd4-977c-eb07a2f58795
+[1797478908.874] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/bin/curl(277) -> host.openshell.internal:8102 [policy:ext_1 engine:opa]
+[1797478908.876] [sandbox] [OCSF ] [ocsf] HTTP:GET [INFO] ALLOWED GET http://host.openshell.internal:8102/labels/RT-40004 [policy:ext_1 engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478908.973] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.3 ports=8101,8102,17436 mapping_id=4bbc92fe-ee69-43a2-8e7c-405b4f23f233
+[1797478908.982] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /usr/local/bin/node(81) -> host.openshell.internal:17436 [policy:local_model engine:opa]
+[1797478908.986] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478921.333] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.3 ports=8101,8102,17436 mapping_id=4ccdbc91-62fb-4685-ae36-5c5f267e4365
+[1797478921.339] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797478989.216] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.3 ports=8101,8102,17436 mapping_id=3a2e31f4-28b8-4420-bbd5-9e9bb2d17e23
+[1797478989.221] [sandbox] [OCSF ] [ocsf] HTTP:POST [INFO] ALLOWED POST http://host.openshell.internal:17436/v1/chat/completions [policy:local_model engine:l7] [http_event_kind:decision request_sequence:1]
+[1797479003.337] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=3bb36999-dfa9-4115-b6d9-1eba9581c692, target=unix:/run/openshell/ssh.sock)
+[1797479005.193] [gateway] [INFO ] [openshell_server::supervisor_session] supervisor session: relay opened successfully
+[1797479005.195] [gateway] [INFO ] [openshell_server::supervisor_session] relay stream: claimed pending relay, bridging
+[1797479005.198] [gateway] [INFO ] [openshell_server::grpc::sandbox] ExecSandbox (relay): command started
+[1797479005.191] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=3150ba65-6e5d-4571-8c3d-991587893538, target=unix:/run/openshell/ssh.sock)
+[1797479005.191] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797479005.331] [gateway] [INFO ] [openshell_server::supervisor_session] supervisor session: relay opened successfully
+[1797479005.332] [gateway] [INFO ] [openshell_server::supervisor_session] relay stream: claimed pending relay, bridging
+[1797479005.332] [gateway] [INFO ] [openshell_server::grpc::sandbox] ExecSandbox (relay): command started
+[1797479005.241] [sandbox] [OCSF ] [ocsf] CONFIG:PUBLISHED [INFO] Policy DNS mapped host.openshell.internal resolved=172.17.0.1 synthetic=198.18.0.3 ports=8101,8102,17436 mapping_id=bfb49c47-59e6-4a50-8f13-fa3362709e92
+[1797479005.245] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.3:8199 error=transparent destination mapping is unavailable: transparent TCP mapping does not authorize the requested port
+[1797479005.245] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(297) -> 198.18.0.3:8199 [reason:transparent_tcp_mapping_denied]
+[1797479005.251] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=3150ba65-6e5d-4571-8c3d-991587893538, target=unix:/run/openshell/ssh.sock)
+[1797479005.330] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay open (channel_id=4498bc1d-28ce-4b25-8328-0298ca28e720, target=unix:/run/openshell/ssh.sock)
+[1797479005.330] [sandbox] [OCSF ] [ocsf] SSH:OPEN [INFO] ALLOWED
+[1797479005.367] [sandbox] [OCSF ] [ocsf] NET:REFUSE [MED] DENIED api.cloud-model.example [reason:policy_dns_ineligible]
+[1797479005.367] [sandbox] [OCSF ] [ocsf] CONFIG:OBSERVATION [INFO] Policy DNS staged unapproved name api.cloud-model.example synthetic=198.18.0.4 for TCP policy review
+[1797479005.370] [sandbox] [WARN ] [openshell_supervisor_network::proxy] Denied staged transparent connection destination=198.18.0.4:443 reason=endpoint api.cloud-model.example:443 is not allowed by any policy
+[1797479005.370] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /usr/bin/curl(303) -> api.cloud-model.example:443 [reason:transparent_tcp_policy_denied]
+[1797479005.376] [sandbox] [OCSF ] [ocsf] EVENT [INFO] ssh relay closed (channel_id=4498bc1d-28ce-4b25-8328-0298ca28e720, target=unix:/run/openshell/ssh.sock)
